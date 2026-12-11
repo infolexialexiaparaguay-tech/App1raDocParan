@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="navy_950">#FF081221</color>
+    <color name="navy_900">#FF0C1B31</color>
+    <color name="gold_primary">#FFC9A45C</color>
+    <color name="cream_light">#FFF7F1E3</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>
